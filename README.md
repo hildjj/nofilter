@@ -9,7 +9,7 @@ like a growable [Buffer](https://nodejs.org/api/buffer.html).
 I kept needing this, and none of the existing packages seemed to have enough
 features, test coverage, etc.
 
-# Examples
+## Examples
 
 As a data sink:
 ```js
